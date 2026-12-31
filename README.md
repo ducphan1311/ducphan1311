@@ -68,6 +68,9 @@ I build reliable mobile products for banking, fintech, healthcare, e-commerce, a
 
 ### Featured work
 
+- **GPBank Biz** — corporate digital banking mobile app, developed 2025–August 2026; completed.
+- **Ebond** — data-engineering experience implementing CDC (Change Data Capture) with PostgreSQL, Kafka, Flink, and Java.
+
 | Project | What it demonstrates & Highlights | Stack | Activity |
 |---|---|---|---|
 | [⚡ Splitbill Zero](https://github.com/ducphan1311/splitbill-zero) | **Idea & UX-driven bill splitting:** Zero-install web flow solving real group expense pain points. End-to-end (A-Z) delivery with Live Camera OCR, realtime collaborative sessions, dynamic VietQR generation, and custom backend (with optional Supabase). | TypeScript / Web / Node.js | ![Stars](https://img.shields.io/github/stars/ducphan1311/splitbill-zero?style=flat-square) ![Last commit](https://img.shields.io/github/last-commit/ducphan1311/splitbill-zero?style=flat-square&label=last) |
@@ -92,7 +95,7 @@ I build reliable mobile products for banking, fintech, healthcare, e-commerce, a
 
 ## Selected product experience
 
-- **VPBank NeoBiz Plus** — corporate digital banking across Flutter, Swift, and native mobile integrations.
+- **VPBank SmartSME** — current Mobile Developer work using Swift, within a 6-developer mobile team and a 20-person project team. [App Store](https://apps.apple.com/vn/app/smartsme/id6742097505) · [Google Play](https://play.google.com/store/apps/details?id=com.vpbank.smartsme&hl=vi).
 - **Finavi** — fintech product delivery with Flutter and backend collaboration.
 - **HMUH AI** — healthcare application experience.
 - **YODY** — e-commerce product development.
