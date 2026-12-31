@@ -68,6 +68,8 @@ I build reliable mobile products for banking, fintech, healthcare, e-commerce, a
 
 ### Featured work
 
+- **VPBank SmartSME** — current Mobile Developer work using Swift, within a 6-developer mobile team and a 20-person project team. [App Store](https://apps.apple.com/vn/app/smartsme/id6742097505) · [Google Play](https://play.google.com/store/apps/details?id=com.vpbank.smartsme&hl=vi).
+- **VPBank NeoBiz Plus** — 2025 Mobile Developer work; primary responsibility for deposits, reporting, and secure login flows. [App Store](https://apps.apple.com/vn/app/vpbank-neobiz-plus/id1659613560) · [Google Play](https://play.google.com/store/apps/details?id=com.vpbank.mobileappcmp&hl=vi).
 - **GPBank Biz** — corporate digital banking mobile app, developed 2025–August 2026; completed.
 - **Ebond** — data-engineering experience implementing CDC (Change Data Capture) with PostgreSQL, Kafka, Flink, and Java.
 
@@ -95,7 +97,6 @@ I build reliable mobile products for banking, fintech, healthcare, e-commerce, a
 
 ## Selected product experience
 
-- **VPBank SmartSME** — current Mobile Developer work using Swift, within a 6-developer mobile team and a 20-person project team. [App Store](https://apps.apple.com/vn/app/smartsme/id6742097505) · [Google Play](https://play.google.com/store/apps/details?id=com.vpbank.smartsme&hl=vi).
 - **Finavi** — fintech product delivery with Flutter and backend collaboration.
 - **HMUH AI** — healthcare application experience.
 - **YODY** — e-commerce product development.
